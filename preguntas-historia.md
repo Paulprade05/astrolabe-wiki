@@ -36,7 +36,7 @@ El tratado caduca, la guerra vuelve y tú, un piloto que lleva correo, acabas co
 
 ### 1. Si eliges bando, ¿cómo encaja el final cerrado?
 
-- [ ] ⭐ El mismo desenlace para todos, visto desde tu bando. Cambia a quién pierdes y cómo te recuerdan
+- [X] ⭐ El mismo desenlace para todos, visto desde tu bando. Cambia a quién pierdes y cómo te recuerdan
 - [ ] Un final cerrado distinto para cada bando
 - [ ] El mismo final exacto, elijas lo que elijas
 
@@ -44,10 +44,10 @@ Respuesta:
 
 ### 2. ¿Con quién se puede ir el jugador?
 
-- [ ] ⭐ Concordia
-- [ ] ⭐ Gremio
-- [ ] ⭐ Mareas
-- [ ] ⭐ Amarre
+- [X] ⭐ Concordia
+- [X] ⭐ Gremio
+- [X] ⭐ Mareas
+- [X] ⭐ Amarre
 - [ ] Sin Puerto, los piratas
 - [ ] Con nadie: ir por libre
 
@@ -56,15 +56,15 @@ Respuesta:
 ### 3. ¿Cómo de larga?
 
 - [ ] Unas 15 misiones por partida
-- [ ] ⭐ Unas 35 por partida
+- [] ⭐ Unas 35 por partida
 - [ ] 50 o más por partida
 
-Respuesta:
+Respuesta: Las ya planteadas en la wiki del juego
 
 ### 4. ¿Cuándo se elige bando?
 
 - [ ] Al empezar la partida
-- [ ] ⭐ Tras el primer acto, cuando ya conoces a todos
+- [x] ⭐ Tras el primer acto, cuando ya conoces a todos
 - [ ] Sin elegirlo en un menú: lo deciden tus actos
 
 Respuesta:
@@ -72,16 +72,16 @@ Respuesta:
 ### 5. ¿Se puede traicionar al bando elegido?
 
 - [ ] No, la elección es para siempre
-- [ ] ⭐ Sí, una vez, y se paga caro
+- [x] ⭐ Sí, una vez, y se paga caro
 - [ ] Sí, cuantas veces quieras
 
 Respuesta:
 
 ### 6. ¿De qué tipo es la oscuridad?
 
-- [ ] ⭐ Moral: nadie es bueno y tú tampoco sales limpio
-- [ ] De guerra: pérdidas, refugiados, ciudades vacías
-- [ ] De miedo: silencio, naves muertas, algo que no encaja
+- [x] ⭐ Moral: nadie es bueno y tú tampoco sales limpio
+- [x] De guerra: pérdidas, refugiados, ciudades vacías
+- [x] De miedo: silencio, naves muertas, algo que no encaja
 - [ ] De desesperanza: hagas lo que hagas, se pierde
 
 Respuesta:
@@ -89,15 +89,15 @@ Respuesta:
 ### 7. ¿Qué queda al final?
 
 - [ ] Nada bueno: gana la mentira
-- [ ] ⭐ Algo pequeño: se para lo peor, a un precio muy alto
+- [x] ⭐ Algo pequeño: se para lo peor, a un precio muy alto
 - [ ] Esperanza clara después de mucho dolor
 
 Respuesta:
 
 ### 8. ¿Quién es el malo?
 
-- [ ] ⭐ Todos firmaron: no hay un malo, hay culpables
-- [ ] Una persona con cara y nombre
+- [x] ⭐ Todos firmaron: no hay un malo, hay culpables
+- [x] Una persona con cara y nombre
 - [ ] Un bando entero
 - [ ] Tu propio jefe, el del bando que elijas
 
@@ -109,11 +109,11 @@ Respuesta:
 
 ### 9. ¿Qué puede aparecer?
 
-- [ ] ⭐ Muertes de personajes que conoces
-- [ ] ⭐ Civiles y refugiados que no se salvan
-- [ ] ⭐ Traiciones de alguien en quien confiabas
-- [ ] Suicidio o sacrificio voluntario
-- [ ] Tortura, contada y no mostrada
+- [x] ⭐ Muertes de personajes que conoces
+- [x] ⭐ Civiles y refugiados que no se salvan
+- [x] ⭐ Traiciones de alguien en quien confiabas
+- [x] Suicidio o sacrificio voluntario
+- [x] Tortura, contada y no mostrada
 - [ ] Niños en peligro
 
 Respuesta:
@@ -125,14 +125,14 @@ Respuesta:
 ### 11. ¿Debe el juego obligarte a hacer algo malo?
 
 - [ ] Sí, y sin saberlo hasta después
-- [ ] ⭐ A veces, eligiendo entre dos cosas malas
+- [x] ⭐ A veces, eligiendo entre dos cosas malas
 - [ ] No, siempre tiene que haber una salida decente
 
 Respuesta:
 
 ### 12. ¿Hay humor?
 
-- [ ] ⭐ Un poco, seco, para respirar
+- [x] ⭐ Un poco, seco, para respirar
 - [ ] Nada
 
 Respuesta:
@@ -141,15 +141,15 @@ Respuesta:
 
 ### 13. ¿Qué te mueve al empezar?
 
-- [ ] ⭐ Nada: solo cobrar, y te vas metiendo
-- [ ] Una deuda que no puedes pagar
+- [] ⭐ Nada: solo cobrar, y te vas metiendo
+- [x] Una deuda que no puedes pagar
 - [ ] Alguien a quien buscas
 
 Respuesta:
 
 ### 14. ¿Tienes que ver con Marea Baja sin saberlo?
 
-- [ ] ⭐ No, eres un cualquiera, y eso es lo importante
+- [x] ⭐ No, eres un cualquiera, y eso es lo importante
 - [ ] Sí, saliste de allí de pequeño
 - [ ] Sí, y en el otro lado: tu familia firmó
 
@@ -158,25 +158,25 @@ Respuesta:
 ### 15. ¿Habla el jugador?
 
 - [ ] Nunca
-- [ ] ⭐ Eliges respuestas cortas
+- [x] ⭐ Eliges respuestas cortas
 - [ ] Solo decide con lo que hace
 
-Respuesta:
+Respuesta: quiero que tenga dialogos en la historia con los personajes
 
 ### 16. ¿Cómo te llaman los demás, si no tienes nombre?
 
-- [ ] ⭐ «Correo»
+- [x] ⭐ «Correo»
 - [ ] Por el nombre de tu nave
 - [ ] Cada bando te pone un mote
 
-Respuesta:
+Respuesta: que el jugador elija el nombre del personaje que quieren que usen
 
 # Los personajes
 
 ### 17. Chispa, el robot, ¿qué sabe?
 
-- [ ] ⭐ Estuvo en la firma y tardas en descubrir que te lo oculta
-- [ ] No recuerda nada y se asusta al recordar
+- [x] ⭐ Estuvo en la firma y tardas en descubrir que te lo oculta
+- [x] No recuerda nada y se asusta al recordar
 - [ ] Solo acompaña
 
 Respuesta:
@@ -184,7 +184,7 @@ Respuesta:
 ### 18. ¿Cómo acaba Chispa?
 
 - [ ] Muere
-- [ ] ⭐ Pierde la memoria
+- [x] ⭐ Pierde la memoria
 - [ ] Sobrevive
 - [ ] Depende de lo que hagas
 
@@ -194,13 +194,13 @@ Respuesta:
 
 - [ ] Uno por bando
 - [ ] ⭐ Dos por bando: uno en quien confiar y otro en quien no
-- [ ] Muchos
+- [x] Muchos
 
 Respuesta:
 
 ### 20. ¿Alguien te persigue toda la historia?
 
-- [ ] ⭐ Sí, otro piloto como tú que eligió el bando contrario
+- [x] ⭐ Sí, otro piloto como tú que eligió el bando contrario
 - [ ] Sí, un cazador a sueldo
 - [ ] No
 
@@ -210,7 +210,7 @@ Respuesta:
 
 Aurelia Sanz (Concordia), Bruno Okoye (Gremio), Nerea Lund (Mareas), Tove (Amarre).
 
-Respuesta:
+Respuesta: si me gustan, ya que son faciles de recordar
 
 # El mundo y los bandos
 
@@ -220,19 +220,19 @@ Respuesta:
 - [ ] ⭐ Sus patrullas te atacan, pero sus estaciones te dejan atracar, reparar y guardar
 - [ ] Solo empeora el trato
 
-Respuesta:
+Respuesta: Empeora el trato y puede que sus patrullas te ataquen dependiendo de la zona que estes, y las estaciones te cobran comision por uso por no ser de su bando
 
 ### 23. ¿Cambia el mapa con la guerra?
 
 - [ ] No
-- [ ] ⭐ Sí: bloqueos, precios de guerra y estaciones dañadas mientras dura
+- [x] ⭐ Sí: bloqueos, precios de guerra y estaciones dañadas mientras dura
 - [ ] Sí, y algunas estaciones cambian de dueño para siempre
 
-Respuesta:
+Respuesta: quiero que las naves nodrizas, las naves gigantes que comandan batallones, que pueden ser tan grandes como la mitad de la luna mas o menos que se puedan destruir y poder encontrarte con ruinas de ese estilo por el espacio
 
 ### 24. ¿Se puede perder una estación para siempre?
 
-- [ ] ⭐ No, porque allí guardas, vendes y reparas
+- [x] ⭐ No, porque allí guardas, vendes y reparas
 - [ ] Sí, una, y que duela
 
 Respuesta:
@@ -240,7 +240,7 @@ Respuesta:
 ### 25. ¿Hay algo no humano?
 
 - [ ] ⭐ No, todo lo hicimos nosotros
-- [ ] Algo que nunca se explica: La Puerta, El Monolito
+- [x] Algo que nunca se explica: La Puerta, El Monolito
 - [ ] Sí, y se descubre
 
 Respuesta:
@@ -249,7 +249,7 @@ Respuesta:
 
 ### 26. ¿Es obligatoria?
 
-- [ ] ⭐ No: la sigues cuando quieres y espera
+- [x] ⭐ No: la sigues cuando quieres y espera
 - [ ] El primer acto sí, el resto no
 - [ ] Es el centro del juego
 
@@ -257,44 +257,44 @@ Respuesta:
 
 ### 27. ¿Qué misiones te apetecen?
 
-- [ ] ⭐ Escoltar a alguien
-- [ ] ⭐ Colarte en un bloqueo sin que te vean
-- [ ] ⭐ Grandes batallas
-- [ ] ⭐ Investigar un pecio y reconstruir qué pasó
-- [ ] Huir de algo que no puedes vencer
+- [x] ⭐ Escoltar a alguien
+- [x] ⭐ Colarte en un bloqueo sin que te vean
+- [x] ⭐ Grandes batallas
+- [x] ⭐ Investigar un pecio y reconstruir qué pasó
+- [x] Huir de algo que no puedes vencer
 - [ ] Rescatar a contrarreloj
-- [ ] Perseguir a alguien
+- [x] Perseguir a alguien
 
 Respuesta:
 
 ### 28. ¿Decisiones con tiempo?
 
 - [ ] Sí, si no contestas también cuenta
-- [ ] ⭐ Solo en momentos clave
+- [x] ⭐ Solo en momentos clave
 - [ ] No
 
 Respuesta:
 
 ### 29. ¿Se puede fallar una misión de historia?
 
-- [ ] Se repite hasta que sale
+- [x] Se repite hasta que sale
 - [ ] ⭐ Las importantes se repiten; en otras la historia sigue con el fallo
 
 Respuesta:
 
 ### 30. ¿Cómo se cuenta?
 
-- [ ] ⭐ Mensajes de radio escritos mientras vuelas
-- [ ] ⭐ Conversaciones en la estación
-- [ ] ⭐ Grabaciones que encuentras
-- [ ] ⭐ Noticias distintas según el bando
-- [ ] Escenas con la cámara fuera de la nave
+- [x] ⭐ Mensajes de radio escritos mientras vuelas
+- [x] ⭐ Conversaciones en la estación
+- [x] ⭐ Grabaciones que encuentras
+- [x] ⭐ Noticias distintas según el bando
+- [x] Escenas con la cámara fuera de la nave
 
-Respuesta:
+Respuesta: quiero poder salir de la nave en las estaciones cuando la historia no tiene nada que ver con las naves que sea en plan un lugar cerrado y los personajes en 3d vista cenital y al interactuar con ellos sale la silueta del personaje, un texto de lo que esta diciendo y si es importante la voz hecha con eleven labs
 
 ### 31. ¿Qué película, serie, libro o juego te gustaría que recordara?
 
-Respuesta:
+Respuesta: star wars, dune, interestellar y de ese tipo
 
 ### 32. ¿Hay alguna escena que ya te imagines?
 
@@ -319,14 +319,14 @@ Los tiempos de hoy están medidos; los demás son **una cuenta aproximada**, sin
 
 ### 33. ¿Qué quieres acelerar?
 
-- [ ] ⭐ El crucero entre planetas
-- [ ] También la velocidad normal, los 300 m/s de la Vencejo
+- [x] ⭐ El crucero entre planetas
+- [x] También la velocidad normal, los 300 m/s de la Vencejo
 
 Respuesta:
 
 ### 34. ¿Cómo se consigue?
 
-- [ ] ⭐ Niveles 1 y 2 comprados en la estación, y el 3 como premio de la historia
+- [x] ⭐ Niveles 1 y 2 comprados en la estación, y el 3 como premio de la historia
 - [ ] Todo comprado
 - [ ] Todo con la historia
 
@@ -334,7 +334,7 @@ Respuesta:
 
 ### 35. ¿Cuánto debería durar el viaje más largo con todo al máximo?
 
-- [ ] Unos 5 minutos
+- [x] Unos 5 minutos
 - [ ] ⭐ Unos 15 minutos
 - [ ] Unos 25 minutos
 
@@ -343,6 +343,6 @@ Respuesta:
 ### 36. ¿Cuándo lo hacemos?
 
 - [ ] ⭐ Antes de la 1.0: sirve con historia o sin ella
-- [ ] Con el Plan 2.0
+- [x] Con el Plan 2.0
 
 Respuesta:
